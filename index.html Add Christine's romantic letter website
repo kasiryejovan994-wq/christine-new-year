@@ -1,0 +1,132 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My Christine ❤️</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(145deg,#210d19,#581c35,#24101e);
+  color: #fff1e9;
+  font-family: Georgia, serif;
+  text-align: center;
+  padding: 35px 18px;
+}
+.card {
+  max-width: 620px;
+  margin: 20px auto;
+  padding: 30px 23px;
+  border: 1px solid #d5a45b;
+  border-radius: 20px;
+  background: rgba(255,255,255,.07);
+  box-shadow: 0 10px 40px #0005;
+}
+.rose { font-size: 42px; }
+h1 { color: #f4c5cf; font-size: 34px; }
+h2 { color: #e8bd79; }
+p {
+  font-size: 17px;
+  line-height: 1.9;
+}
+button {
+  background: #d6a45e;
+  color: #351426;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px;
+}
+.letter { text-align: left; }
+footer { color: #e8bd79; margin-top: 30px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="rose">🌹 ❤️ 🌹</div>
+  <h1>To My Dearest Christine</h1>
+  <p>A special New Year message from Jovan.</p>
+
+  <button onclick="playMessage()">▶ Play My Message</button>
+  <button onclick="pauseMessage()">Ⅱ Pause</button>
+
+  <audio id="voice" src="audio/christine-voice.mp3"></audio>
+  <audio id="music" src="audio/romantic-piano.mp3" loop></audio>
+
+  <div class="letter">
+    <h2>My Christine...</h2>
+
+    <p>Happy New Year, my love. ❤️</p>
+
+    <p>I wish you a beautiful year filled with happiness,
+    peace, success and countless reasons to smile.
+    Please extend my warm wishes to all your friends,
+    especially your bestie.</p>
+
+    <p>Sometimes I know I can be a jerk. Sometimes I
+    go quiet, act differently or fail to express what
+    is happening inside my heart.</p>
+
+    <p>But I want you to understand something.
+    Deep down, I really, really love you.</p>
+
+    <h2>I REALLY, REALLY, REALLY MISS YOU ❤️</h2>
+
+    <p>Sometimes I wish I could just pause everything
+    and have one beautiful moment with you. To see
+    your face, hear your voice and enjoy your company.</p>
+
+    <p>I wish to see you again soon, Christine.
+    That is something I genuinely look forward to.</p>
+
+    <p>I want to be someone who stands beside you,
+    listens to you, understands you and keeps learning
+    how to love you better.</p>
+
+    <p>I cannot promise every day will be perfect,
+    but I can promise to keep making an honest effort
+    to stand by your side.</p>
+
+    <p>You are loved. You are missed. And you mean
+    so much to me.</p>
+
+    <p>Happy New Year, my beautiful Christine.</p>
+
+    <p>With all my heart,<br><strong>Jovan ❤️</strong></p>
+  </div>
+
+  <footer>Made with love, especially for you. ❤️</footer>
+</div>
+
+<script>
+const voice = document.getElementById("voice");
+const music = document.getElementById("music");
+
+async function playMessage() {
+  if (!voice.src || voice.error) {
+    alert("The voice recording will be added soon.");
+    return;
+  }
+  try {
+    music.volume = 0.15;
+    voice.volume = 1;
+    await music.play();
+    await voice.play();
+  } catch (error) {
+    alert("Please try pressing Play again.");
+  }
+}
+
+function pauseMessage() {
+  voice.pause();
+  music.pause();
+}
+</script>
+</body>
+</html>
